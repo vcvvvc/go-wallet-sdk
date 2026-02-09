@@ -6,7 +6,7 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/felt"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/felt"
 )
 
 type Resource string

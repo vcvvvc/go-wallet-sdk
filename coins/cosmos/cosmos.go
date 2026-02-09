@@ -16,10 +16,10 @@ import (
 	"github.com/btcsuite/btcd/btcutil"
 	"github.com/btcsuite/btcd/btcutil/bech32"
 	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/okx/go-wallet-sdk/coins/cosmos/tx"
-	"github.com/okx/go-wallet-sdk/coins/cosmos/types"
-	"github.com/okx/go-wallet-sdk/coins/cosmos/types/ethsecp256k1"
-	"github.com/okx/go-wallet-sdk/coins/cosmos/types/ibc"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos/tx"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos/types"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos/types/ethsecp256k1"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos/types/ibc"
 	"golang.org/x/crypto/sha3"
 )
 

@@ -4,9 +4,9 @@ package network
 
 import (
 	"bytes"
-	"github.com/okx/go-wallet-sdk/coins/stellar/hash"
-	"github.com/okx/go-wallet-sdk/coins/stellar/support/errors"
-	"github.com/okx/go-wallet-sdk/coins/stellar/xdr"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/hash"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/support/errors"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/xdr"
 	"strings"
 )
 

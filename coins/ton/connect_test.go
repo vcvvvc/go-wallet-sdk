@@ -8,8 +8,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/okx/go-wallet-sdk/coins/ton/ton/wallet"
-	"github.com/okx/go-wallet-sdk/coins/ton/tvm/cell"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/ton/wallet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tvm/cell"
 )
 
 func TestFromBOC(t *testing.T) {

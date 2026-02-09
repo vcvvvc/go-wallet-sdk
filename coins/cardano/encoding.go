@@ -3,7 +3,7 @@ package cardano
 import (
 	"fmt"
 
-	"github.com/okx/go-wallet-sdk/crypto/cbor"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/cbor"
 )
 
 var cborEnc, _ = cbor.CanonicalEncOptions().EncMode()

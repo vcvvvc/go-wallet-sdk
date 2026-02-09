@@ -1,7 +1,7 @@
 package cairo1
 
 import (
-	"github.com/okx/go-wallet-sdk/coins/starknet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet"
 	"math/big"
 )
 

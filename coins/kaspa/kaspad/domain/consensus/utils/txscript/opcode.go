@@ -9,7 +9,7 @@ import (
 	"crypto/sha256"
 	"encoding/binary"
 	"fmt"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/utils/constants"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/utils/constants"
 	"hash"
 
 	"golang.org/x/crypto/blake2b"

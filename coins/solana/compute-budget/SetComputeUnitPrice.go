@@ -16,7 +16,7 @@ package computebudget
 
 import (
 	"errors"
-	"github.com/okx/go-wallet-sdk/coins/solana/base"
+	"github.com/vcvvvc/go-wallet-sdk/coins/solana/base"
 )
 
 type SetComputeUnitPrice struct {

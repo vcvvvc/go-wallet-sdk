@@ -14,7 +14,7 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/okx/go-wallet-sdk/crypto/go-bip39/wordlists"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip39/wordlists"
 
 	"golang.org/x/crypto/pbkdf2"
 )

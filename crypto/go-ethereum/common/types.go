@@ -28,7 +28,7 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common/hexutil"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common/hexutil"
 	"golang.org/x/crypto/sha3"
 )
 

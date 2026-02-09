@@ -8,10 +8,10 @@ import (
 	"github.com/btcsuite/btcd/btcec/v2"
 	"github.com/btcsuite/btcd/btcec/v2/ecdsa"
 	"github.com/btcsuite/btcd/btcec/v2/schnorr"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/utils/consensushashing"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/dagconfig"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/util"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/utils/consensushashing"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/dagconfig"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/util"
 	"github.com/pkg/errors"
 )
 

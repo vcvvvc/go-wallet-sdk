@@ -5,7 +5,7 @@
 package btcec
 
 import (
-	secp "github.com/okx/go-wallet-sdk/crypto/dcrec/secp256k1"
+	secp "github.com/vcvvvc/go-wallet-sdk/crypto/dcrec/secp256k1"
 )
 
 // PrivateKey wraps an ecdsa.PrivateKey as a convenience mainly for signing

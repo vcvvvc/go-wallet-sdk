@@ -3,9 +3,9 @@ package cardano
 import (
 	"encoding/hex"
 
-	"github.com/okx/go-wallet-sdk/coins/cardano/crypto"
-	"github.com/okx/go-wallet-sdk/crypto/go-bip32"
-	"github.com/okx/go-wallet-sdk/crypto/go-bip39"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cardano/crypto"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip32"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip39"
 )
 
 func DerivePrvKey(mnemonic string, path string) (string, error) {

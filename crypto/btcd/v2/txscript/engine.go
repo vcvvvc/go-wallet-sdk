@@ -9,9 +9,9 @@ import (
 	"bytes"
 	"crypto/sha256"
 	"fmt"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/btcec"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/wire"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/btcec"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/wire"
 	"math/big"
 	"strings"
 )

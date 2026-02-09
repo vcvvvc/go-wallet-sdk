@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/wire"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/wire"
 )
 
 var (

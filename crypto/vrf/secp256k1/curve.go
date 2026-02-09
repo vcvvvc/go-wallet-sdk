@@ -15,7 +15,7 @@ Copyright (c) 2018 SmartContract ChainLink, Ltd.
 package secp256k1
 
 import (
-	secp256k1BTCD "github.com/okx/go-wallet-sdk/crypto/btcd/btcec"
+	secp256k1BTCD "github.com/vcvvvc/go-wallet-sdk/crypto/btcd/btcec"
 	"go.dedis.ch/kyber/v3"
 	"math/big"
 )

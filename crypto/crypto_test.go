@@ -20,9 +20,9 @@ import (
 	"github.com/btcsuite/btcd/btcec/v2/ecdsa"
 	"github.com/btcsuite/btcd/btcutil"
 	"github.com/btcsuite/btcd/btcutil/bech32"
-	"github.com/okx/go-wallet-sdk/crypto/base58"
-	"github.com/okx/go-wallet-sdk/crypto/go-bip32"
-	"github.com/okx/go-wallet-sdk/crypto/go-bip39"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/base58"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip32"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip39"
 	"golang.org/x/crypto/sha3"
 )
 

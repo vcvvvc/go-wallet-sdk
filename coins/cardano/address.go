@@ -4,8 +4,8 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/crypto/bech32"
-	"github.com/okx/go-wallet-sdk/crypto/cbor"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/bech32"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/cbor"
 	"golang.org/x/crypto/blake2b"
 )
 

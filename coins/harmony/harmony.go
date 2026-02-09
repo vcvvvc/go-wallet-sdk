@@ -8,8 +8,8 @@ import (
 
 	"github.com/btcsuite/btcd/btcec/v2"
 	"github.com/btcsuite/btcd/btcutil/bech32"
-	"github.com/okx/go-wallet-sdk/coins/ethereum"
-	"github.com/okx/go-wallet-sdk/util"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ethereum"
+	"github.com/vcvvvc/go-wallet-sdk/util"
 )
 
 var (

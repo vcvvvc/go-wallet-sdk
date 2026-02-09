@@ -6,7 +6,7 @@ import (
 	"fmt"
 
 	"filippo.io/edwards25519"
-	"github.com/okx/go-wallet-sdk/coins/cardano/ed25519"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cardano/ed25519"
 )
 
 // Derive derives a children XPrv using BIP32-Ed25519

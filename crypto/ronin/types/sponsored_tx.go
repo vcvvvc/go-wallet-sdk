@@ -4,8 +4,8 @@ import (
 	"bytes"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common"
-	"github.com/okx/go-wallet-sdk/crypto/rlp"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/rlp"
 )
 
 type SponsoredTx struct {

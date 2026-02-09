@@ -8,8 +8,8 @@ import (
 	"bytes"
 	"io"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/wire"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/wire"
 )
 
 // TxIndexUnknown is the value returned for a transaction index that is unknown.

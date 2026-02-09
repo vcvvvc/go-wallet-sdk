@@ -4,7 +4,7 @@
 package btcec
 
 import (
-	secp "github.com/okx/go-wallet-sdk/crypto/dcrec/secp256k1"
+	secp "github.com/vcvvvc/go-wallet-sdk/crypto/dcrec/secp256k1"
 )
 
 // Error identifies an error related to public key cryptography using a

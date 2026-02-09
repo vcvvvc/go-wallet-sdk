@@ -7,7 +7,7 @@ package ecdsa
 
 import (
 	"encoding/hex"
-	"github.com/okx/go-wallet-sdk/crypto/dcrec/secp256k1"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/dcrec/secp256k1"
 	"testing"
 )
 

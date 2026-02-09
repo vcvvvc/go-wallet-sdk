@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common"
 	"golang.org/x/crypto/sha3"
 )
 

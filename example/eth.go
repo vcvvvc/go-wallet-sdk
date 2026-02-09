@@ -8,10 +8,10 @@ import (
 
 	"github.com/btcsuite/btcd/btcec/v2"
 	"github.com/ethereum/go-ethereum/common"
-	"github.com/okx/go-wallet-sdk/coins/ethereum"
-	"github.com/okx/go-wallet-sdk/crypto/go-bip32"
-	"github.com/okx/go-wallet-sdk/crypto/go-bip39"
-	"github.com/okx/go-wallet-sdk/util"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ethereum"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip32"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip39"
+	"github.com/vcvvvc/go-wallet-sdk/util"
 )
 
 

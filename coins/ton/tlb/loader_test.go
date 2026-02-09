@@ -13,8 +13,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/address"
-	"github.com/okx/go-wallet-sdk/coins/ton/tvm/cell"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/address"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tvm/cell"
 )
 
 type smallStruct struct {

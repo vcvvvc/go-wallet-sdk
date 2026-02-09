@@ -3,7 +3,7 @@ package solana
 import (
 	"testing"
 
-	"github.com/okx/go-wallet-sdk/crypto/base58"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/base58"
 	"github.com/stretchr/testify/assert"
 )
 

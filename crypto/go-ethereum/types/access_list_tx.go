@@ -17,7 +17,7 @@
 package types
 
 import (
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common"
 	"math/big"
 )
 

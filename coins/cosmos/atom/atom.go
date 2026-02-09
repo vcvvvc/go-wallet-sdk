@@ -10,8 +10,8 @@ import (
 	"github.com/btcsuite/btcd/btcec/v2/ecdsa"
 	"github.com/btcsuite/btcd/btcutil"
 	"github.com/btcsuite/btcd/btcutil/bech32"
-	"github.com/okx/go-wallet-sdk/coins/cosmos/tx"
-	"github.com/okx/go-wallet-sdk/coins/cosmos/types"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos/tx"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos/types"
 )
 
 const (

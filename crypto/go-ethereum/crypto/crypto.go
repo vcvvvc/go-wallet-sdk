@@ -31,8 +31,8 @@ import (
 	"math/big"
 	"os"
 
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common"
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common/math"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common/math"
 	"golang.org/x/crypto/sha3"
 )
 

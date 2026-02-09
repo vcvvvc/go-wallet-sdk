@@ -1,11 +1,11 @@
-module github.com/okx/go-wallet-sdk/coins/oracle/vrf
+module github.com/vcvvvc/go-wallet-sdk/coins/oracle/vrf
 
 go 1.23.0
 
 require (
 	github.com/btcsuite/btcd/btcec/v2 v2.3.4
 	github.com/ethereum/go-ethereum v1.16.1
-	github.com/okx/go-wallet-sdk/crypto v0.0.3
+	github.com/vcvvvc/go-wallet-sdk/crypto v0.0.3
 	github.com/shopspring/decimal v1.3.1
 	github.com/stretchr/testify v1.10.0
 	go.dedis.ch/kyber/v3 v3.1.0

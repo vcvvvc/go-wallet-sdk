@@ -1,6 +1,6 @@
 package subnetworks
 
-import "github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
+import "github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
 
 var (
 	// SubnetworkIDNative is the default subnetwork ID which is used for transactions without related payload data

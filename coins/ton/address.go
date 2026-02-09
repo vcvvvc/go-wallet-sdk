@@ -6,10 +6,10 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/okx/go-wallet-sdk/util"
+	"github.com/vcvvvc/go-wallet-sdk/util"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/address"
-	"github.com/okx/go-wallet-sdk/coins/ton/ton/wallet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/address"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/ton/wallet"
 )
 
 var (

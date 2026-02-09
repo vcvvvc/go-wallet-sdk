@@ -3,7 +3,7 @@ package cairo1
 import (
 	"errors"
 	"fmt"
-	"github.com/okx/go-wallet-sdk/coins/starknet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet"
 	"math/big"
 	"strings"
 )

@@ -7,9 +7,9 @@ package txscript
 import (
 	"fmt"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/btcutil"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/chaincfg"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/wire"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/btcutil"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/chaincfg"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/wire"
 )
 
 const (

@@ -8,8 +8,8 @@ import (
 
 	"github.com/blocto/solana-go-sdk/common"
 	"github.com/blocto/solana-go-sdk/types"
-	"github.com/okx/go-wallet-sdk/crypto/base58"
-	"github.com/okx/go-wallet-sdk/util"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/base58"
+	"github.com/vcvvvc/go-wallet-sdk/util"
 )
 
 // SolanaTxParams represents the parameters needed to construct a Solana transaction

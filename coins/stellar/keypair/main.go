@@ -3,9 +3,9 @@ package keypair
 import (
 	"crypto/rand"
 	"errors"
-	"github.com/okx/go-wallet-sdk/coins/stellar/network"
-	"github.com/okx/go-wallet-sdk/coins/stellar/strkey"
-	"github.com/okx/go-wallet-sdk/coins/stellar/xdr"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/network"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/strkey"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/xdr"
 	"io"
 )
 

@@ -1,10 +1,10 @@
-module github.com/okx/go-wallet-sdk/coins/sui
+module github.com/vcvvvc/go-wallet-sdk/coins/sui
 
 go 1.23.0
 
 require (
 	github.com/dchest/blake2b v1.0.0
-	github.com/okx/go-wallet-sdk/crypto v0.0.3
+	github.com/vcvvvc/go-wallet-sdk/crypto v0.0.3
 	github.com/stretchr/testify v1.10.0
 )
 

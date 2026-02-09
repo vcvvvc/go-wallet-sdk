@@ -23,7 +23,7 @@ import (
 	"math/big"
 	"os"
 
-	"github.com/okx/go-wallet-sdk/crypto/dcrec/secp256k1"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/dcrec/secp256k1"
 )
 
 // curveParams houses the secp256k1 curve parameters for convenient access.

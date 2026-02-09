@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/okx/go-wallet-sdk/coins/starknet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet"
 )
 
 const pri = "0x01a820094d8a382db8f6b78a84eb70d909f4344b98a497c52e78de19e049f2da"

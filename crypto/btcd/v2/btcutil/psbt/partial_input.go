@@ -6,8 +6,8 @@ import (
 	"io"
 	"sort"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/txscript"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/wire"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/txscript"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/wire"
 )
 
 // PInput is a struct encapsulating all the data that can be attached to any

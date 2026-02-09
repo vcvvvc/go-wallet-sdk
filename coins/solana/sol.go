@@ -7,14 +7,14 @@ import (
 	"errors"
 	"fmt"
 
-	associatedtokenaccount "github.com/okx/go-wallet-sdk/coins/solana/associated-token-account"
-	computebudget "github.com/okx/go-wallet-sdk/coins/solana/compute-budget"
+	associatedtokenaccount "github.com/vcvvvc/go-wallet-sdk/coins/solana/associated-token-account"
+	computebudget "github.com/vcvvvc/go-wallet-sdk/coins/solana/compute-budget"
 
-	"github.com/okx/go-wallet-sdk/coins/solana/base"
-	"github.com/okx/go-wallet-sdk/coins/solana/system"
-	"github.com/okx/go-wallet-sdk/coins/solana/token"
-	"github.com/okx/go-wallet-sdk/crypto/base58"
-	"github.com/okx/go-wallet-sdk/crypto/go-bip39"
+	"github.com/vcvvvc/go-wallet-sdk/coins/solana/base"
+	"github.com/vcvvvc/go-wallet-sdk/coins/solana/system"
+	"github.com/vcvvvc/go-wallet-sdk/coins/solana/token"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/base58"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-bip39"
 )
 
 var (

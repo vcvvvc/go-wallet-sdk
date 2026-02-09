@@ -46,7 +46,7 @@ import (
 	"io"
 	"strconv"
 
-	"github.com/okx/go-wallet-sdk/coins/cardano/ed25519/edwards25519"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cardano/ed25519/edwards25519"
 )
 
 const (

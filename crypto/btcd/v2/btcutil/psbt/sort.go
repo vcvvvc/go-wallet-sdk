@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"sort"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
 )
 
 // InPlaceSort modifies the passed packet's wire TX inputs and outputs to be

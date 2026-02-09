@@ -1,10 +1,10 @@
-module github.com/okx/go-wallet-sdk/coins/zcash
+module github.com/vcvvvc/go-wallet-sdk/coins/zcash
 
 go 1.23.0
 
 require (
-	github.com/okx/go-wallet-sdk/crypto v0.0.3
-	github.com/okx/go-wallet-sdk/util v0.0.6
+	github.com/vcvvvc/go-wallet-sdk/crypto v0.0.3
+	github.com/vcvvvc/go-wallet-sdk/util v0.0.6
 	github.com/stretchr/testify v1.10.0
 )
 

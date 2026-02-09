@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/tlb"
-	"github.com/okx/go-wallet-sdk/coins/ton/tvm/cell"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tlb"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tvm/cell"
 )
 
 // Contract source:

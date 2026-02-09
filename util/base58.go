@@ -1,6 +1,6 @@
 package util
 
-import "github.com/okx/go-wallet-sdk/crypto/base58"
+import "github.com/vcvvvc/go-wallet-sdk/crypto/base58"
 
 // Decode base58 check encoded string with version bytes
 func CheckDecodeDoubleV(s string) (result []byte, version [2]byte, err error) {

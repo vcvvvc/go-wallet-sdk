@@ -2,7 +2,7 @@ package subnetworks
 
 import (
 	"bytes"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
 )
 
 // Less returns true iff id a is less than id b

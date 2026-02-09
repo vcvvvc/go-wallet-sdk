@@ -2,9 +2,9 @@ package v3
 
 import (
 	"errors"
-	"github.com/okx/go-wallet-sdk/coins/starknet"
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/crypto"
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/felt"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/crypto"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/felt"
 	"math/big"
 )
 

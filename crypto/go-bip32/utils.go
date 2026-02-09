@@ -8,9 +8,9 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/crypto/base58"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/btcec"
-	"github.com/okx/go-wallet-sdk/crypto/ripemd160"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/base58"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/btcec"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/ripemd160"
 )
 
 var (

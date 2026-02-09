@@ -3,7 +3,7 @@ package xdr
 import (
 	"errors"
 	"fmt"
-	"github.com/okx/go-wallet-sdk/coins/stellar/strkey"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/strkey"
 	"regexp"
 	"strings"
 )

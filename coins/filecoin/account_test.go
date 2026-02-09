@@ -5,7 +5,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/okx/go-wallet-sdk/util"
+	"github.com/vcvvvc/go-wallet-sdk/util"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

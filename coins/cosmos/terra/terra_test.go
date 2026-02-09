@@ -4,7 +4,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/okx/go-wallet-sdk/coins/cosmos/types"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos/types"
 	"github.com/stretchr/testify/require"
 )
 

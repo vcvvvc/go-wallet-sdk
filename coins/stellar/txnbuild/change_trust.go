@@ -1,9 +1,9 @@
 package txnbuild
 
 import (
-	"github.com/okx/go-wallet-sdk/coins/stellar/amount"
-	"github.com/okx/go-wallet-sdk/coins/stellar/support/errors"
-	"github.com/okx/go-wallet-sdk/coins/stellar/xdr"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/amount"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/support/errors"
+	"github.com/vcvvvc/go-wallet-sdk/coins/stellar/xdr"
 	"math"
 )
 

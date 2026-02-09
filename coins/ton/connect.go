@@ -11,9 +11,9 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/address"
-	"github.com/okx/go-wallet-sdk/coins/ton/tlb"
-	"github.com/okx/go-wallet-sdk/coins/ton/ton/wallet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/address"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tlb"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/ton/wallet"
 )
 
 const (

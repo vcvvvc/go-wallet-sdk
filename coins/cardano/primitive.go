@@ -6,7 +6,7 @@ import (
 	"math/big"
 	"reflect"
 
-	"github.com/okx/go-wallet-sdk/crypto/cbor"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/cbor"
 )
 
 type Network byte

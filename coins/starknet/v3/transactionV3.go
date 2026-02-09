@@ -6,9 +6,9 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/okx/go-wallet-sdk/coins/starknet"
-	"github.com/okx/go-wallet-sdk/coins/starknet/cairo1"
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/felt"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/cairo1"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/felt"
 )
 
 var (

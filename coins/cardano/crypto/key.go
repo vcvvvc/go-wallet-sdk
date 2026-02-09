@@ -4,8 +4,8 @@ import (
 	"crypto/sha512"
 	"encoding/hex"
 
-	"github.com/okx/go-wallet-sdk/coins/cardano/ed25519"
-	"github.com/okx/go-wallet-sdk/crypto/bech32"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cardano/ed25519"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/bech32"
 	"golang.org/x/crypto/blake2b"
 	"golang.org/x/crypto/pbkdf2"
 )

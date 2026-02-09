@@ -7,9 +7,9 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/okx/go-wallet-sdk/coins/near/utils"
-	"github.com/okx/go-wallet-sdk/crypto/base58"
-	"github.com/okx/go-wallet-sdk/util"
+	"github.com/vcvvvc/go-wallet-sdk/coins/near/utils"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/base58"
+	"github.com/vcvvvc/go-wallet-sdk/util"
 	"github.com/shopspring/decimal"
 )
 

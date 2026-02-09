@@ -11,7 +11,7 @@ import (
 	"github.com/btcsuite/btcd/chaincfg/chainhash"
 	"github.com/btcsuite/btcd/txscript"
 	"github.com/btcsuite/btcd/wire"
-	"github.com/okx/go-wallet-sdk/crypto/blake2b"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/blake2b"
 	"io"
 )
 

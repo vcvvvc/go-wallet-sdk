@@ -4,7 +4,7 @@ import (
 	"encoding/hex"
 	"fmt"
 
-	"github.com/okx/go-wallet-sdk/coins/cardano/crypto"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cardano/crypto"
 	"golang.org/x/crypto/blake2b"
 )
 

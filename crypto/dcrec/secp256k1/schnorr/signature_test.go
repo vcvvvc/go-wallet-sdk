@@ -7,8 +7,8 @@ package schnorr
 import (
 	"bytes"
 	"errors"
-	"github.com/okx/go-wallet-sdk/crypto/blake256"
-	"github.com/okx/go-wallet-sdk/crypto/dcrec/secp256k1"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/blake256"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/dcrec/secp256k1"
 	"math/rand"
 	"testing"
 	"time"

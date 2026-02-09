@@ -12,9 +12,9 @@ import (
 	"fmt"
 	"hash"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/btcec"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/chaincfg/chainhash"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/wire"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/btcec"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/chaincfg/chainhash"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/wire"
 	"golang.org/x/crypto/ripemd160"
 )
 

@@ -1,7 +1,7 @@
 package kujira
 
 import (
-	"github.com/okx/go-wallet-sdk/coins/cosmos"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cosmos"
 	"github.com/stretchr/testify/require"
 	"testing"
 )

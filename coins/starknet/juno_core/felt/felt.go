@@ -6,7 +6,7 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/fp"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/fp"
 )
 
 type Felt struct {

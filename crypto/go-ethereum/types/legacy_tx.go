@@ -19,7 +19,7 @@ package types
 import (
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common"
 )
 
 // LegacyTx is the transaction data of regular Ethereum transactions.

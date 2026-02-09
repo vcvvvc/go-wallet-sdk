@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/okx/go-wallet-sdk/coins/cardano/crypto"
+	"github.com/vcvvvc/go-wallet-sdk/coins/cardano/crypto"
 )
 
 type StakeCredentialType uint64

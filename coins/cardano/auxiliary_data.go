@@ -3,7 +3,7 @@ package cardano
 import (
 	"reflect"
 
-	"github.com/okx/go-wallet-sdk/crypto/cbor"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/cbor"
 )
 
 // Metadata represents the transaction metadata.

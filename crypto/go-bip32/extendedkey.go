@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/btcutil/hdkeychain"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/btcutil/hdkeychain"
 )
 
 func DerivePubKeyFromExtendedKey(extendedPublicKey string, path string) ([]byte, error) {

@@ -10,7 +10,7 @@ import (
 	"io"
 	"strconv"
 
-	"github.com/okx/go-wallet-sdk/crypto/btcd/chaincfg/chainhash"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/chaincfg/chainhash"
 )
 
 const (

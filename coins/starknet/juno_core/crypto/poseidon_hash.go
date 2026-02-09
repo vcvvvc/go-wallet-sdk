@@ -1,7 +1,7 @@
 package crypto
 
 import (
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/felt"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/felt"
 	"sync"
 )
 

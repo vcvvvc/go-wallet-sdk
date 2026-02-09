@@ -1,4 +1,4 @@
-module github.com/okx/go-wallet-sdk/coins/bitcoin
+module github.com/vcvvvc/go-wallet-sdk/coins/bitcoin
 
 go 1.23.0
 
@@ -9,8 +9,8 @@ require (
 	github.com/btcsuite/btcd/btcutil/psbt v1.1.8
 	github.com/btcsuite/btcd/chaincfg/chainhash v1.1.0
 	github.com/ethereum/go-ethereum v1.16.1
-	github.com/okx/go-wallet-sdk/crypto v0.0.3
-	github.com/okx/go-wallet-sdk/util v0.0.6
+	github.com/vcvvvc/go-wallet-sdk/crypto v0.0.3
+	github.com/vcvvvc/go-wallet-sdk/util v0.0.6
 	github.com/stretchr/testify v1.10.0
 )
 

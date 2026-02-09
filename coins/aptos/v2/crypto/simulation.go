@@ -1,6 +1,6 @@
 package crypto
 
-import "github.com/okx/go-wallet-sdk/coins/aptos/v2/bcs"
+import "github.com/vcvvvc/go-wallet-sdk/coins/aptos/v2/bcs"
 
 // region NoAuthenticator
 

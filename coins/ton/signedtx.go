@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/ton/wallet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/ton/wallet"
 )
 
 type SignedTx struct {

@@ -28,8 +28,8 @@ import (
 	"strings"
 
 	"github.com/bits-and-blooms/bitset"
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/field/hash"
-	"github.com/okx/go-wallet-sdk/coins/starknet/juno_core/field/pool"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/field/hash"
+	"github.com/vcvvvc/go-wallet-sdk/coins/starknet/juno_core/field/pool"
 )
 
 // Element represents a field element stored on 4 words (uint64)

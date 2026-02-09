@@ -7,11 +7,11 @@ package txscript
 import (
 	"bytes"
 	"fmt"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/btcec"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/btcec/schnorr"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
-	"github.com/okx/go-wallet-sdk/crypto/btcd/v2/wire"
-	secp "github.com/okx/go-wallet-sdk/crypto/dcrec/secp256k1"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/btcec"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/btcec/schnorr"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/chaincfg/chainhash"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/btcd/v2/wire"
+	secp "github.com/vcvvvc/go-wallet-sdk/crypto/dcrec/secp256k1"
 )
 
 // TapscriptLeafVersion represents the various possible versions of a tapscript

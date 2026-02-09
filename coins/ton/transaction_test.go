@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/okx/go-wallet-sdk/coins/ton/ton/wallet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/ton/wallet"
 )
 
 var (

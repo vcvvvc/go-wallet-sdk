@@ -11,7 +11,7 @@ import (
 	"io"
 
 	"github.com/veraison/go-cose"
-	ed255192 "github.com/okx/go-wallet-sdk/coins/cardano/ed25519"
+	ed255192 "github.com/vcvvvc/go-wallet-sdk/coins/cardano/ed25519"
 )
 
 type OkExtendedPrivateKey []byte

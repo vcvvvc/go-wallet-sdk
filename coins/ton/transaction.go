@@ -7,12 +7,12 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/tvm/cell"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tvm/cell"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/address"
-	"github.com/okx/go-wallet-sdk/coins/ton/tlb"
-	"github.com/okx/go-wallet-sdk/coins/ton/ton/jetton"
-	"github.com/okx/go-wallet-sdk/coins/ton/ton/wallet"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/address"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tlb"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/ton/jetton"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/ton/wallet"
 )
 
 type TransferParams struct {

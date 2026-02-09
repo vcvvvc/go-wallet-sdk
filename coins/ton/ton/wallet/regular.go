@@ -3,7 +3,7 @@ package wallet
 import (
 	"context"
 
-	"github.com/okx/go-wallet-sdk/coins/ton/tvm/cell"
+	"github.com/vcvvvc/go-wallet-sdk/coins/ton/tvm/cell"
 )
 
 type RegularBuilder interface {

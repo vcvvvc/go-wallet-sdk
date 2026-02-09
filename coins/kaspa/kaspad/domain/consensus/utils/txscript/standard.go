@@ -6,10 +6,10 @@ package txscript
 
 import (
 	"fmt"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/utils/constants"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/domain/dagconfig"
-	"github.com/okx/go-wallet-sdk/coins/kaspa/kaspad/util"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/model/externalapi"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/consensus/utils/constants"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/domain/dagconfig"
+	"github.com/vcvvvc/go-wallet-sdk/coins/kaspa/kaspad/util"
 
 	"github.com/pkg/errors"
 )

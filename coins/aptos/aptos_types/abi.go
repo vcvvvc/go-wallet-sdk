@@ -1,9 +1,9 @@
 package aptos_types
 
 import (
-	"github.com/okx/go-wallet-sdk/coins/aptos/bcs"
-	"github.com/okx/go-wallet-sdk/coins/aptos/serde"
-	"github.com/okx/go-wallet-sdk/coins/aptos/v2/api"
+	"github.com/vcvvvc/go-wallet-sdk/coins/aptos/bcs"
+	"github.com/vcvvvc/go-wallet-sdk/coins/aptos/serde"
+	"github.com/vcvvvc/go-wallet-sdk/coins/aptos/v2/api"
 )
 
 /**

@@ -20,7 +20,7 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/okx/go-wallet-sdk/crypto/go-ethereum/common"
+	"github.com/vcvvvc/go-wallet-sdk/crypto/go-ethereum/common"
 )
 
 func bigFromHex(hex string) *big.Int {
